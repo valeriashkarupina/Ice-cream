@@ -1,0 +1,644 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Titan+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "DM Sans", sans-serif;
+    --font-titan: "Titan One", sans-serif;
+    --pig-dark: #D41443;
+    --white: #FFFFFF;
+    --pig-1: #FFB8CA;
+    --pig-2: #FFA5BA;
+    --coffee: #F0D1A5;
+    --green: #C2E297;
+    --black: #000000;
+    --gay: #907E82;
+    --hr: #FAFAFA;
+    --fuck: #FAFAFA;
+}
+
+.sec01 {
+    background-color: var(--pig-1);
+    width: 100%;
+    height: 665px;
+}
+
+header {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 190px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    z-index: 2;
+}
+
+nav p {
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--white);
+}
+
+header button {
+    width: 159px;
+    height: 44px;
+    border-radius: 22px;
+    border: none;
+    background-color: var(--white);
+
+    color: var(--pig-dark);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.sec1 h1 {
+    font-family: var(--font-titan);
+    font-weight: 400;
+    font-size: 38px;
+    text-transform: uppercase;
+    color: var(--white);
+    width: 277px;
+}
+
+.sec1 span {
+    font-family: var(--font-titan);
+    font-weight: 400;
+    font-size: 58px;
+    text-transform: uppercase;
+    color: var(--pig-dark);
+    position: relative;
+    top: -10px;
+}
+
+.btn1 {
+    width: 104px;
+    height: 40px;
+    opacity: 1;
+    border-radius: 20px;
+    border: none;
+    background-color: var(--pig-dark);
+
+    font-weight: 400;
+    font-size: 14px;
+    text-align: center;
+    color: var(--white);
+}
+
+.btn1:hover {
+    background-color: var(--white);
+    color: var(--pig-dark);
+}
+
+.btn2 {
+    width: 138px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: var(--white);
+    border: none;
+
+    font-weight: 400;
+    font-size: 14px;
+    text-align: center;
+    color: var(--pig-dark);
+}
+
+.btn2:hover {
+    background-color: var(--pig-dark);
+    color: var(--white);
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.icecream {
+    position: relative;
+    top: 84px;
+    left: 115px;
+}
+
+.sec1 p {
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--white);
+    width: 200px;
+
+    position: absolute;
+    top: 485px;
+    left: 295px;
+}
+
+.btn3 {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: var(--white);
+    border: none;
+    position: absolute;
+    top: 583px;
+    left: 295px;
+}
+
+.sec1 h2 {
+    font-family: var(--font-titan);
+    font-weight: 400;
+    font-size: 46px;
+    color: var(--pig-dark);
+    text-transform: uppercase;
+    text-align: right;
+}
+
+.sec1 h5 {
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--white);
+    text-align: right;
+    margin-top: 2px;
+}
+
+.lala1 {
+    width: 72px;
+    height: 77px;
+    position: absolute;
+    top: 156px;
+    left: 1186px;
+    z-index: 999;
+}
+
+.lala2 {
+    width: 92px;
+    height: 76px;
+    position: absolute;
+    top: 248px;
+    left: 1166px;
+    z-index: 999;
+}
+
+.sec2 {
+    width: 100%;
+    height: 900px;
+}
+
+h4 {
+    font-family: var(--font-titan);
+    font-weight: 400;
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--pig-2);
+    margin-top: 127px;
+}
+
+h3 {
+    font-family: var(--font-titan);
+    font-weight: 400;
+    font-size: 58px;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--pig-dark);
+}
+
+.sec2 p {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 176%;
+    color: var(--white);
+    width: 240px;
+    margin-top: 32px;
+    position: relative;
+    left: 44px;
+}
+
+.nazarlox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 259px;
+}
+
+.pink {
+    width: 329px;
+    height: 525px;
+    border-radius: 24px;
+    background-color: var(--pig-1);
+    text-align: center;
+}
+
+.nazarlox img {
+    margin-top: 32px;
+}
+
+.sec2 button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    margin-top: 50px;
+    background-color: var(--white);
+}
+
+.coffee {
+    width: 329px;
+    height: 525px;
+    border-radius: 24px;
+    background-color: var(--coffee);
+    text-align: center;
+}
+
+.green {
+    width: 329px;
+    height: 525px;
+    border-radius: 24px;
+    background-color: var(--green);
+    text-align: center;
+}
+
+.fuckingnazar1 {
+    position: absolute;
+    top: 956px;
+    left: 165px;
+}
+
+.fuckingnazar2 {
+    position: absolute;
+    top: 956px;
+    left: 520px;
+}
+
+.fuckingnazar3 {
+    position: absolute;
+    top: 956px;
+    left: 875px;
+}
+
+.sec3 {
+    height: 700px;
+    width: 100%;
+    background-color: #FFF5F6;
+}
+
+.sec3 p {
+    color: var(--black);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 176%;
+    letter-spacing: 4%;
+    width: 463px;
+    position: relative;
+    z-index: 999;
+}
+
+.sec3 h6 {
+    color: var(--gay);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 194%;
+    letter-spacing: 4%;
+    width: 463px;
+    margin-top: 35px;
+    position: relative;
+    z-index: 999;
+}
+
+.sec3 button {
+    width: 176px;
+    height: 44px;
+    border-radius: 22px;
+    background-color: var(--white);
+    border: none;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--pig-dark);
+    margin-top: 45px;
+}
+
+.korova {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 74px;
+}
+
+.olezha {
+    position: absolute;
+    width: 1370px;
+    top: 2090px;
+}
+
+.sec4 {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 67px;
+    background-color: #FFF5F6;
+}
+
+.sec4 h3 {
+    text-align: left;
+    text-transform: none;
+    margin-top: 40px;
+}
+
+.sec4 p {
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--black);
+    line-height: 176%;
+    letter-spacing: 2%;
+    width: 300px;
+    margin-top: 15px;
+}
+
+.sec5 img {
+    width: 1369px;
+}
+
+.sec6 {
+    width: 100%;
+    height: 350px;
+}
+
+.victor {
+    margin-top: 123px;
+    position: relative;
+    left: 47%;
+}
+
+.monaco {
+    width: 926px;
+    height: 138px;
+    background-color: var(--fuck);
+    margin-top: 15px;
+    position: relative;
+    left: 230px;
+}
+
+.sec6 p {
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--black);
+    line-height: 186%;
+    letter-spacing: 4%;
+    text-align: center;
+    width: 750px;
+    position: relative;
+    top: 47px;
+    left: 87px;
+    z-index: 9999999;
+}
+
+.fuckingnikita1 {
+    position: absolute;
+    top: 3745px;
+    left: 280px;
+}
+
+.fuckingnikita2 {
+    width: 813px;
+    height: 0.5px;
+    background-color: var(--gay);
+    border: none;
+
+    position: absolute;
+    top: 3789px;
+    left: 285px;
+}
+
+.fuckingnikita3 {
+    width: 813px;
+    height: 0.5px;
+    background-color: var(--gay);
+    border: none;
+
+    position: absolute;
+    top: 3818px;
+    left: 285px;
+}
+
+.circles {
+    position: relative;
+    left: 670px;
+}
+
+.sec6 h6 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 186%;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.home {
+    position: relative;
+    top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.home button {
+    background: none;
+    border: none;
+}
+
+.sec7 {
+    width: 100%;
+    height: 900px;
+}
+
+.batia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 31px;
+    position: relative;
+    top: 200px;
+}
+
+.diva {
+    width: 330px;
+    height: 572px;
+    border-radius: 24px;
+    background-color: var(--white);
+    position: relative;
+    z-index: 999999;
+    box-shadow: 0px 8px 30px 0px #D414431A;
+}
+
+.sec7 h6 {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 186%;
+    letter-spacing: 4%;
+    text-align: center;
+    color: var(--white);
+    width: 73px;
+    height: 28px;
+    background-color: var(--coffee);
+    border-radius: 6px;
+    position: relative;
+    top: 51px;
+    left: 43px;
+}
+
+.sec7 h5 {
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--black);
+    line-height: 186%;
+    letter-spacing: 4%;
+    position: relative;
+    top: 85px;
+    left: 43px;
+}
+
+.sec7 p {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 183%;
+    letter-spacing: 4%;
+    color: var(--gay);
+    position: relative;
+    left: 43px;
+    top: 90px;
+    width: 243px;
+}
+
+.sec7 .pinktext {
+    color: var(--pig-2);
+    position: relative;
+    top: 135px;
+}
+
+.sec7 hr {
+    width: 234px;
+    height: 0.5px;
+    background-color: #E1E1E1;
+    border: none;
+    position: relative;
+    left: 43px;
+    top: 115px;
+}
+
+.dearolegcallmecorrectlypls {
+    position: absolute;
+    width: 100%;
+    top: 4100px;
+    left: 0;
+    z-index: 99999;
+}
+
+.bitton1 {
+    width: 198px;
+    height: 44px;
+    border-radius: 22px;
+    background-color: var(--pig-dark);
+    border: none;
+
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--white);
+    position: relative;
+    left: 500px;
+    top: 300px;
+    z-index: 999999;
+}
+
+.bitton2 {
+    width: 180px;
+    height: 44px;
+    border-radius: 22px;
+    background-color: var(--white);
+    border: none;
+
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--pig-dark);
+    position: relative;
+    left: 510px;
+    top: 300px;
+     z-index: 999999;
+}
+
+footer {
+    width: 100%;
+    height: 360px;
+}
+
+.foot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 280px;
+    margin-top: 100px;
+    position: relative;
+     z-index: 999999;
+}
+
+footer p {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 186%;
+    letter-spacing: 2%;
+    color: var(--black);
+}
+
+.smm {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    gap: 25px;
+    margin-top: 120px;
+}
+
+.smm button {
+    width: 34px;
+    height: 34px;
+    border: none;
+    background-color: #FEA5BB;
+    border-radius: 50%;
+}
+
+footer hr {
+    width: 1380px;
+    height: 0.5px;
+    background-color: #E1E1E1;
+    border: none;
+    position: relative;
+    top: 90px;
+    left: 3px;
+}
+
+.finally {
+    color: var(--gay); 
+    font-size: 14px;
+    position: relative;
+    top: 100px;
+    text-align: center;
+}
+
+.vitia {
+    width: 100%;
+    height: 1062px;
+    background-color: #FFF5F6;
+    position: absolute;
+    top: 4130px;
+}
